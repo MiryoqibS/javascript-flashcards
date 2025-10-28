@@ -1,0 +1,14 @@
+.add-card {
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    width: 100%;
+    align-items: center;
+    position: relative;
+
+    input {
+        width: 100%;
+    }
+
+    button {}
+}

@@ -1,0 +1,9 @@
+.cards {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    margin-inline: auto;
+    gap: 12px;
+    padding-block: 30px;
+}

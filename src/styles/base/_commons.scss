@@ -1,0 +1,37 @@
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    line-height: var(--font-height);
+    font-size: var(--font-size);
+    font-family: var(--font-base);
+    color: var(--color-dark);
+    transition: var(--transition-theme);
+}
+
+#app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+a,
+svg {
+    transition: all .4s ease;
+}
+
+input {
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
